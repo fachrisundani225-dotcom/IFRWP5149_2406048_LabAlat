@@ -56,6 +56,7 @@
 | 4️⃣ | **Use Case Diagram Lanjutan: Generalization dan Collaboration** |
 | 5️⃣ | **Skenario Use Case: Dari Diagram ke Langkah Kegiatan** |
 | 6️⃣ | **Activity Diagram: Dari Skenario ke Alur Aktivitas** |
+| 7️⃣ | **ASEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS** |
 
 </div>
 
