@@ -30,7 +30,7 @@
 
 - 🎓 **Praktikum Analisis dan Desain Berorientasi Objek**
 - 🆔 **NIM: 2406048**
-- 📂 **Repository Tugas:** [IFRWP5149_2406048_Labat](https://github.com/fachrisundani225-dotcom/IFRWP5149_2406048_Labat)
+- 📂 **Repository Tugas:** [IFRWP5149_2406048_Labat](https://github.com/fachrisundani225-dotcom/IFRWP5149_2406048_LabAlat)
 - 🌱 Sedang belajar **Pengenalan Lingkungan Praktikum dan Kakas Pemodelan UML**
 - 💻 Tertarik dengan Web Development dan Programming
 - 📫 Cara menghubungi saya: **Hubungi admin**
@@ -57,6 +57,7 @@
 | 5️⃣ | **Skenario Use Case: Dari Diagram ke Langkah Kegiatan** |
 | 6️⃣ | **Activity Diagram: Dari Skenario ke Alur Aktivitas** |
 | 7️⃣ | **ASEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS** |
+| 8️⃣ | **CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN** |
 
 </div>
 

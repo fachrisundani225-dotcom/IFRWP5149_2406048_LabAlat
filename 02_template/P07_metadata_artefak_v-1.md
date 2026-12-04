@@ -1,6 +1,6 @@
 ID artefak          : 07
 Judul               : SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
-Pertemuan           : ketujuh
+Pertemuan           : delapan
 Sumber Sekenario    : modul
 Jenis/Status        : latihan
 Kakas               : drawio
