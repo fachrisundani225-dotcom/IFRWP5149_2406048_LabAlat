@@ -30,7 +30,7 @@
 
 - 🎓 **Praktikum Analisis dan Desain Berorientasi Objek**
 - 🆔 **NIM: 2406048**
-- 📂 **Repository Tugas:** [IFRWP5149_2406048_Labat](https://github.com/fachrisundani225-dotcom/IFRWP5149_2406048_LabAlat)
+- 📂 **Repository Tugas:** [IFRWP5149_2406048_LabAlat](https://github.com/fachrisundani225-dotcom/IFRWP5149_2406048_LabAlat)
 - 🌱 Sedang belajar **Pengenalan Lingkungan Praktikum dan Kakas Pemodelan UML**
 - 💻 Tertarik dengan Web Development dan Programming
 - 📫 Cara menghubungi saya: **Hubungi admin**

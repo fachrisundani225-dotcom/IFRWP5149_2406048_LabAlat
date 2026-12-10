@@ -1,0 +1,85 @@
+<mxfile host="65bd71144e">
+    <diagram id="sia-class" name="P08 SIA Class Diagram">
+        <mxGraphModel dx="1074" dy="671" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1000" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;fontStyle=1;fontSize=14;align=left;verticalAlign=middle;" value="P08 SIA Class Diagram Final v01 (2406048)" vertex="1">
+                    <mxGeometry height="30" width="400" x="40" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="pkg" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=90;tabHeight=22;tabPosition=left;html=1;whiteSpace=wrap;verticalAlign=top;align=left;spacingLeft=10;fillColor=none;" value="Akademik" vertex="1">
+                    <mxGeometry height="700" width="900" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="190" width="260" x="80" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_a1" parent="mhs" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nim: String" vertex="1">
+                    <mxGeometry height="26" width="260" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_a2" parent="mhs" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nama: String" vertex="1">
+                    <mxGeometry height="26" width="260" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_a3" parent="mhs" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- programStudi: String" vertex="1">
+                    <mxGeometry height="26" width="260" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_line" parent="mhs" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="260" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_m1" parent="mhs" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ tambah(): void" vertex="1">
+                    <mxGeometry height="26" width="260" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_m2" parent="mhs" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ ubah(): void" vertex="1">
+                    <mxGeometry height="26" width="260" y="138" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_m3" parent="mhs" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ hapus(): void" vertex="1">
+                    <mxGeometry height="26" width="260" y="164" as="geometry"/>
+                </mxCell>
+                <mxCell id="nmk" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="138" width="280" x="620" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="nmk_a1" parent="nmk" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nilai: int" vertex="1">
+                    <mxGeometry height="26" width="280" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="nmk_a2" parent="nmk" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- statusPublikasi: StatusPublikasi" vertex="1">
+                    <mxGeometry height="26" width="280" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="nmk_line" parent="nmk" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+                    <mxGeometry height="8" width="280" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="nmk_m1" parent="nmk" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ inputNilai(nilai: int): void" vertex="1">
+                    <mxGeometry height="26" width="280" y="86" as="geometry"/>
+                </mxCell>
+                <mxCell id="nmk_m2" parent="nmk" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ publikasikan(): void" vertex="1">
+                    <mxGeometry height="26" width="280" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="assoc" edge="1" parent="1" source="nmk" style="endArrow=none;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;" target="mhs" value="nilai milik mahasiswa">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="assoc_src" connectable="0" parent="assoc" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="-1" as="geometry">
+                        <mxPoint x="-8" y="-4" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="assoc_tgt" connectable="0" parent="assoc" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="1" as="geometry">
+                        <mxPoint x="8" y="-4" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="enum" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="«enumeration»&lt;br&gt;StatusPublikasi" vertex="1">
+                    <mxGeometry height="92" width="280" x="620" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="enum_v1" parent="enum" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="Belum Terpublikasi" vertex="1">
+                    <mxGeometry height="26" width="280" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="enum_v2" parent="enum" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="Terpublikasi" vertex="1">
+                    <mxGeometry height="26" width="280" y="66" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Legenda:&lt;/b&gt; kotak class terdiri atas tiga bagian, yaitu nama class, atribut, dan method. Setiap atribut ditulis dengan tipe sesudah titik dua (misalnya - statusPublikasi: StatusPublikasi) dan setiap method ditulis dengan tipe kembali sesudah titik dua (misalnya + publikasikan(): void). Tanda - berarti private dan tanda + berarti public. Garis tanpa mata panah adalah association; angka di ujung garis adalah multiplisitas; kotak besar adalah package Akademik; kotak berlabel «enumeration» memuat nilai tetap." vertex="1">
+                    <mxGeometry height="70" width="900" x="40" y="770" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
